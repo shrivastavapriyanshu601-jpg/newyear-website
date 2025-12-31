@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #0b0c2a;
+  color: white;
+  text-align: center;
+}
+
+/* HOME */
+#home {
+  position: relative;
+  height: 100vh;
+}
+
+canvas {
+  position: absolute;
+  inset: 0;
+}
+
+.center {
+  position: relative;
+  top: 40%;
+}
+
+button {
+  background: #ff79c6;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+button:hover {
+  background: #ff92d0;
+}
+
+/* MAIN PAGE */
+.hidden {
+  display: none;
+}
+
+#main {
+  padding: 30px;
+}
+
+.subtitle {
+  margin-bottom: 20px;
+  color: #ccc;
+}
+
+/* CAT STICKERS */
+.cats {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  font-size: 3rem;
+  margin-bottom: 30px;
+}
+
+.cat {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+/* CARDS */
+.card {
+  background: rgba(255,255,255,0.1);
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 400px;
+  border-radius: 15px;
+}
+
+label {
+  display: block;
+  text-align: left;
+  margin: 10px 0;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 10px;
+}

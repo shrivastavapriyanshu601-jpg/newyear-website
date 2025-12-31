@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy New Year 2026 🎆</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HOME SCREEN -->
+<div id="home">
+  <canvas id="fireworks"></canvas>
+  <div class="center">
+    <h1>✨ Welcome 2026 ✨</h1>
+    <button id="enterBtn">Enter Celebration 🎉</button>
+  </div>
+</div>
+
+<!-- MAIN PAGE -->
+<div id="main" class="hidden">
+
+  <h1>🐾 Happy New Year 2026 🐾</h1>
+  <p class="subtitle">May your year be cute, chaotic & successful</p>
+
+  <!-- CAT STICKERS -->
+  <div class="cats">
+    <div class="cat">🐱🎀</div>
+    <div class="cat">🐈‍⬛✨</div>
+    <div class="cat">😺💖</div>
+  </div>
+
+  <!-- INTERACTIVE 1 -->
+  <div class="card">
+    <h2>What will you do in 2026?</h2>
+
+    <label>
+      <input type="checkbox">
+      Travel the gullies for food such as matcha 🍵✈️
+    </label>
+
+    <label>
+      <input type="checkbox">
+      Focus on yourself so you can shut others’ mouth 💅🔥
+    </label>
+
+    <label>
+      <input type="checkbox">
+      Do all of this and become god tier BADDIE 👑⚡
+    </label>
+  </div>
+
+  <!-- INTERACTIVE 2 -->
+  <div class="card">
+    <h2>Your 2026 Promise 💌</h2>
+    <input type="text" id="promise" placeholder="Write one thing you'll promise yourself">
+    <button onclick="savePromise()">Save Promise</button>
+    <p id="output"></p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
